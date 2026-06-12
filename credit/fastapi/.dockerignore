@@ -1,0 +1,32 @@
+# Ignore local python environments and caches
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Ignore MLOps tracking and logs
+mlruns/
+.mlflow/
+logs/
+*.log
+
+# Ignore data folders and research notes
+data/
+notebooks/
+*.csv
+*.xlsx
+*.ipynb
+
+# Ignore local secret variables
+.env
+.env.local
+
+# Ignore git and docker configuration files themselves
+.git/
+.gitignore
+docker-compose.yml
+docker-compose.*.yml

@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML artifacts
+*.pkl
+*.pt
+*.pth
+*.h5
+*.joblib
+
+# Databases
+*.db
+mlflow.db
+
+# OS
+.DS_Store
+
+
+credit/fastapi/.gitignore
